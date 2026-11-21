@@ -1,0 +1,10 @@
+﻿Adapter: NVIDIA GeForce RTX 5090
+DXGI: windowed/borderless tearing supported
+Present: interval=0, ALLOW_TEARING=1
+Present: interval=1, ALLOW_TEARING=0
+VSYNC check ON: HUD 144 FPS; DXGI 146 presents / 1.013832 s = 144.008094 FPS
+Present: interval=0, ALLOW_TEARING=1
+VSYNC check OFF: HUD 638 FPS; DXGI 639 presents / 1.001902 s = 637.786738 FPS
+Present: interval=1, ALLOW_TEARING=0
+VSYNC check ON: HUD 144 FPS; DXGI 145 presents / 1.006988 s = 143.993829 FPS
+Present: interval=0, ALLOW_TEARING=1

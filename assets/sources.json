@@ -1,0 +1,44 @@
+﻿[
+    {
+        "asset":  "concrete_floor_02",
+        "map":  "Diffuse",
+        "license":  "CC0-1.0",
+        "url":  "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_floor_02/concrete_floor_02_diff_1k.jpg",
+        "md5":  "1cfee53d2f82fa59726ab7ae6a2e8c09"
+    },
+    {
+        "asset":  "concrete_floor_02",
+        "map":  "nor_dx",
+        "license":  "CC0-1.0",
+        "url":  "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_floor_02/concrete_floor_02_nor_dx_1k.jpg",
+        "md5":  "2886563b2797280149560bc282089742"
+    },
+    {
+        "asset":  "concrete_floor_02",
+        "map":  "arm",
+        "license":  "CC0-1.0",
+        "url":  "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_floor_02/concrete_floor_02_arm_1k.jpg",
+        "md5":  "5995ee8efda4e7966a277b3d9049eb2b"
+    },
+    {
+        "asset":  "metal_plate_02",
+        "map":  "Diffuse",
+        "license":  "CC0-1.0",
+        "url":  "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/metal_plate_02/metal_plate_02_diff_1k.jpg",
+        "md5":  "531b7e067dc537e0b3c7962175e04ffd"
+    },
+    {
+        "asset":  "metal_plate_02",
+        "map":  "nor_dx",
+        "license":  "CC0-1.0",
+        "url":  "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/metal_plate_02/metal_plate_02_nor_dx_1k.jpg",
+        "md5":  "02714bb17f2c62e03dd0f685757d7721"
+    },
+    {
+        "asset":  "metal_plate_02",
+        "map":  "arm",
+        "license":  "CC0-1.0",
+        "url":  "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/metal_plate_02/metal_plate_02_arm_1k.jpg",
+        "md5":  "ff6e0499763d76c76b1568b16f5f93f6"
+    }
+]

@@ -1,0 +1,35 @@
+﻿[
+    {
+        "asset":  "old_military_compressor",
+        "map":  "Diffuse",
+        "license":  "CC0-1.0",
+        "url":  "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/old_military_compressor/old_military_compressor_diff_1k.jpg",
+        "md5":  "4fd06f3e1e0ae66e2d94815919a9a72a"
+    },
+    {
+        "asset":  "old_military_compressor",
+        "map":  "nor_gl",
+        "license":  "CC0-1.0",
+        "url":  "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/old_military_compressor/old_military_compressor_nor_gl_1k.jpg",
+        "md5":  "dcea43eda8e37f65828ef0d94b51ceb0"
+    },
+    {
+        "asset":  "old_military_compressor",
+        "map":  "arm",
+        "license":  "CC0-1.0",
+        "url":  "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/old_military_compressor/old_military_compressor_arm_1k.jpg",
+        "md5":  "405857ffd078143dde6a8f649446f557"
+    },
+    {
+        "asset":  "old_military_compressor",
+        "license":  "CC0-1.0",
+        "url":  "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/old_military_compressor/old_military_compressor_1k.gltf",
+        "md5":  "eb92a9fa3a1647eaca63a895e97699de"
+    },
+    {
+        "asset":  "old_military_compressor",
+        "license":  "CC0-1.0",
+        "url":  "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/old_military_compressor/old_military_compressor.bin",
+        "md5":  "e342302f88b6714ccaf6934df6c80a4e"
+    }
+]

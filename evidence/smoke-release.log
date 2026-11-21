@@ -1,0 +1,12 @@
+D3D12 debug layer enabled
+Adapter: NVIDIA GeForce RTX 5090
+Renderer online
+XAudio2 mastering voice ready
+Verified Win32 window messages, synthetic XInput mapping/deadzone and all saved settings
+Resize: 960x540
+Resize: 1280x720
+Resize: 3840x2160
+Resize: 1280x720
+Benchmark | NVIDIA GeForce RTX 5090 | 1280x720 | vsync off | 287.839 fps | mean 3.47417 ms | p95 6.4935 ms | GPU mean 1.46423 ms | frames 1441 | elapsed 5.00627 s | debug 1 | XInput connected 0
+End-to-end: elimination -> spectate -> retry -> last standing; player frags 4; simulated seconds 10.091599
+Normal shutdown

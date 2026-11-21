@@ -1,0 +1,11 @@
+﻿NPC-vs-NPC hits before player elimination: 4/6 live rounds
+seed 1 winner LARK   time 35.1 NPC kills 3/3 hits 37 dodges 11 retargets 12
+seed 2 winner LARK   time 67.2 NPC kills 3/3 hits 43 dodges 30 retargets 12
+seed 3 winner ROOK   time 41.6 NPC kills 3/3 hits 39 dodges 22 retargets 18
+seed 4 winner ROOK   time 35.8 NPC kills 3/3 hits 36 dodges 20 retargets 13
+seed 5 winner SWITCH time 51.8 NPC kills 3/3 hits 45 dodges 42 retargets 42
+seed 6 winner LARK   time 67.8 NPC kills 3/3 hits 44 dodges 34 retargets 27
+seed 7 winner LARK   time 35.3 NPC kills 3/3 hits 39 dodges 24 retargets 39
+seed 8 winner LARK   time 61.4 NPC kills 3/3 hits 49 dodges 41 retargets 37
+8 matches: NPC frags 24, hits 332, dodges 224, target changes 200, reloads 45, flank/cover decisions 59/142, pickups 58
+player input-only round: place 1, kills 3, time 7.3
